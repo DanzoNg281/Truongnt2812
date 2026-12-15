@@ -2,7 +2,7 @@
 
 **Android BSP & AOSP Framework Engineer**
 
-I spend most of my time deep in the Android platform — working on the AOSP framework, BSP bring-up, system services, and cross-version porting. On the side, I build lightweight Linux utilities, desktop apps, and terminal tools in Go, C++, and Rust to support my daily AOSP workflow or scratch personal hobby itches.
+I spend most of my time deep in the Android platform - working on the AOSP framework, BSP bring-up, system services, and cross-version porting. On the side, I build lightweight Linux utilities, desktop apps, and terminal tools in Go, C++, and Rust to support my daily AOSP workflow or scratch personal hobby itches.
 
 ## Focus Areas
 
